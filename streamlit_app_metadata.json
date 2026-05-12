@@ -47,7 +47,6 @@
   ],
   "actionable_features": [
     "amenity_air_conditioning",
-    "amenity_balcony_or_patio",
     "amenity_heating",
     "amenity_kitchen",
     "amenity_parking",
@@ -88,7 +87,6 @@
     "amenity_air_conditioning",
     "amenity_heating",
     "amenity_workspace",
-    "amenity_balcony_or_patio",
     "amenity_parking",
     "amenity_self_checkin",
     "amenity_long_term_stays",
