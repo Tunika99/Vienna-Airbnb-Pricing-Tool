@@ -51,7 +51,7 @@ SCENARIO_LABELS: dict[str, str] = {
     "set_minimum_nights_to_3": "Increase minimum nights to 3",
 }
 
-# Never surface as a counterfactual: structural / not realistically changeable by hosts.
+# Structural amenity: keep in the model row (defaults) but no host checkbox and no scenarios.
 _SKIP_SCENARIO_TOGGLES = frozenset({"amenity_balcony_or_patio"})
 
 
@@ -128,6 +128,9 @@ def build_listing_row(form: dict[str, Any], meta: dict) -> dict[str, Any]:
         row["days_since_last_review"] = float(form["days_since_last_review"])
 
     for amenity in meta["amenity_features"]:
+        if amenity in _SKIP_SCENARIO_TOGGLES:
+            row[amenity] = float(defaults.get(amenity, row.get(amenity, 0.0)))
+            continue
         row[amenity] = float(form[amenity])
 
     return row
@@ -326,7 +329,8 @@ def main() -> None:
         st.subheader("Amenities")
         amenity_cols = st.columns(4)
         amenity_values: dict[str, bool] = {}
-        for i, amenity in enumerate(meta["amenity_features"]):
+        _amenities_form = [a for a in meta["amenity_features"] if a not in _SKIP_SCENARIO_TOGGLES]
+        for i, amenity in enumerate(_amenities_form):
             with amenity_cols[i % 4]:
                 pretty = amenity.replace("amenity_", "").replace("_", " ").title()
                 amenity_values[amenity] = st.checkbox(pretty, value=bool(_num_default(amenity, 0.0) >= 0.5))
