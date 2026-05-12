@@ -51,6 +51,9 @@ SCENARIO_LABELS: dict[str, str] = {
     "set_minimum_nights_to_3": "Increase minimum nights to 3",
 }
 
+# Never surface as a counterfactual: structural / not realistically changeable by hosts.
+_SKIP_SCENARIO_TOGGLES = frozenset({"amenity_balcony_or_patio"})
+
 
 @st.cache_resource(show_spinner=False)
 def load_artifacts() -> tuple[Any, dict]:
@@ -134,6 +137,8 @@ def generate_scenarios(row: dict[str, Any], meta: dict) -> list[tuple[str, dict[
     scenarios: list[tuple[str, dict[str, Any]]] = []
 
     for feat in meta["binary_toggle_features"]:
+        if feat in _SKIP_SCENARIO_TOGGLES:
+            continue
         if row.get(feat) in (0, 0.0, False):
             new_row = dict(row)
             new_row[feat] = 1.0
