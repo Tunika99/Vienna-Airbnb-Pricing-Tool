@@ -1,0 +1,541 @@
+{
+  "features": [
+    "property_type_grouped",
+    "accommodates",
+    "bedrooms",
+    "beds",
+    "bathrooms",
+    "neighbourhood_cleansed",
+    "latitude",
+    "longitude",
+    "host_is_superhost",
+    "host_response_time",
+    "host_response_rate",
+    "host_acceptance_rate",
+    "host_identity_verified",
+    "host_listings_count",
+    "instant_bookable",
+    "minimum_nights",
+    "maximum_nights",
+    "review_scores_rating",
+    "review_scores_cleanliness",
+    "review_scores_communication",
+    "review_scores_location",
+    "number_of_reviews",
+    "reviews_per_month",
+    "number_of_reviews_ltm",
+    "reviews_count_from_reviews",
+    "days_since_last_review",
+    "avg_review_length",
+    "review_sentiment_proxy",
+    "review_rating_pct_in_hood",
+    "property_size_cluster",
+    "amenity_wifi",
+    "amenity_kitchen",
+    "amenity_washer",
+    "amenity_air_conditioning",
+    "amenity_heating",
+    "amenity_workspace",
+    "amenity_balcony_or_patio",
+    "amenity_parking",
+    "amenity_self_checkin",
+    "amenity_long_term_stays",
+    "amenity_tv",
+    "amenity_coffee",
+    "amenity_luggage_dropoff",
+    "amenity_pets_allowed"
+  ],
+  "actionable_features": [
+    "amenity_air_conditioning",
+    "amenity_balcony_or_patio",
+    "amenity_heating",
+    "amenity_kitchen",
+    "amenity_parking",
+    "amenity_washer",
+    "amenity_wifi",
+    "amenity_workspace",
+    "host_acceptance_rate",
+    "host_is_superhost",
+    "host_response_rate",
+    "host_response_time",
+    "instant_bookable",
+    "maximum_nights",
+    "minimum_nights"
+  ],
+  "amenity_features": [
+    "amenity_wifi",
+    "amenity_kitchen",
+    "amenity_washer",
+    "amenity_air_conditioning",
+    "amenity_heating",
+    "amenity_workspace",
+    "amenity_balcony_or_patio",
+    "amenity_parking",
+    "amenity_self_checkin",
+    "amenity_long_term_stays",
+    "amenity_tv",
+    "amenity_coffee",
+    "amenity_luggage_dropoff",
+    "amenity_pets_allowed"
+  ],
+  "binary_toggle_features": [
+    "instant_bookable",
+    "host_is_superhost",
+    "host_identity_verified",
+    "amenity_wifi",
+    "amenity_kitchen",
+    "amenity_washer",
+    "amenity_air_conditioning",
+    "amenity_heating",
+    "amenity_workspace",
+    "amenity_balcony_or_patio",
+    "amenity_parking",
+    "amenity_self_checkin",
+    "amenity_long_term_stays",
+    "amenity_tv",
+    "amenity_coffee",
+    "amenity_luggage_dropoff",
+    "amenity_pets_allowed"
+  ],
+  "neighbourhoods": [
+    "Alsergrund",
+    "Brigittenau",
+    "Donaustadt",
+    "Dbling",
+    "Favoriten",
+    "Floridsdorf",
+    "Hernals",
+    "Hietzing",
+    "Innere Stadt",
+    "Josefstadt",
+    "Landstra§e",
+    "Leopoldstadt",
+    "Liesing",
+    "Margareten",
+    "Mariahilf",
+    "Meidling",
+    "Neubau",
+    "Ottakring",
+    "Penzing",
+    "Rudolfsheim-Fnfhaus",
+    "Simmering",
+    "Wieden",
+    "Whring"
+  ],
+  "neighbourhood_centroids": {
+    "Alsergrund": {
+      "lat": 48.22243,
+      "lon": 16.35638705
+    },
+    "Brigittenau": {
+      "lat": 48.23202,
+      "lon": 16.373710588329192
+    },
+    "Donaustadt": {
+      "lat": 48.23356,
+      "lon": 16.4435934
+    },
+    "Dbling": {
+      "lat": 48.24691244797519,
+      "lon": 16.346692309524542
+    },
+    "Favoriten": {
+      "lat": 48.17412666449867,
+      "lon": 16.3757413
+    },
+    "Floridsdorf": {
+      "lat": 48.26383560309482,
+      "lon": 16.405092099999997
+    },
+    "Hernals": {
+      "lat": 48.21943222170317,
+      "lon": 16.33045768737793
+    },
+    "Hietzing": {
+      "lat": 48.1864013,
+      "lon": 16.28910734723885
+    },
+    "Innere Stadt": {
+      "lat": 48.20908804927675,
+      "lon": 16.37142
+    },
+    "Josefstadt": {
+      "lat": 48.21024,
+      "lon": 16.34926
+    },
+    "Landstra§e": {
+      "lat": 48.1980840959738,
+      "lon": 16.39104315
+    },
+    "Leopoldstadt": {
+      "lat": 48.21918040000001,
+      "lon": 16.38753
+    },
+    "Liesing": {
+      "lat": 48.14552245459878,
+      "lon": 16.29631586939835
+    },
+    "Margareten": {
+      "lat": 48.18639484105857,
+      "lon": 16.3586542
+    },
+    "Mariahilf": {
+      "lat": 48.195284235023266,
+      "lon": 16.350491167094756
+    },
+    "Meidling": {
+      "lat": 48.17976188976275,
+      "lon": 16.333065
+    },
+    "Neubau": {
+      "lat": 48.202828219379874,
+      "lon": 16.347682196564104
+    },
+    "Ottakring": {
+      "lat": 48.21086291684536,
+      "lon": 16.32834
+    },
+    "Penzing": {
+      "lat": 48.19531010971965,
+      "lon": 16.303389453442385
+    },
+    "Rudolfsheim-Fnfhaus": {
+      "lat": 48.19379713399187,
+      "lon": 16.32964375170041
+    },
+    "Simmering": {
+      "lat": 48.1755861,
+      "lon": 16.41294550767212
+    },
+    "Wieden": {
+      "lat": 48.19265,
+      "lon": 16.368071084655757
+    },
+    "Whring": {
+      "lat": 48.22408,
+      "lon": 16.34087
+    }
+  },
+  "property_types": [
+    "entire",
+    "hotel_style",
+    "private_room",
+    "shared_or_other"
+  ],
+  "host_response_times": [
+    "a few days or more",
+    "unspecified",
+    "within a day",
+    "within a few hours",
+    "within an hour"
+  ],
+  "property_size_clusters": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "cluster_to_accommodates_median": {
+    "0": 2.0,
+    "1": 4.0,
+    "2": 6.0,
+    "3": 10.0
+  },
+  "defaults": {
+    "property_type_grouped": "entire",
+    "accommodates": 4.0,
+    "bedrooms": 1.0,
+    "beds": 2.0,
+    "bathrooms": 1.0,
+    "neighbourhood_cleansed": "Leopoldstadt",
+    "latitude": 48.202245000000005,
+    "longitude": 16.361100644523283,
+    "host_is_superhost": 0.0,
+    "host_response_time": "within an hour",
+    "host_response_rate": 100.0,
+    "host_acceptance_rate": 99.0,
+    "host_identity_verified": 1.0,
+    "host_listings_count": 8.0,
+    "instant_bookable": 1.0,
+    "minimum_nights": 2.0,
+    "maximum_nights": 365.0,
+    "review_scores_rating": 4.79,
+    "review_scores_cleanliness": 4.79,
+    "review_scores_communication": 4.89,
+    "review_scores_location": 4.75,
+    "number_of_reviews": 15.0,
+    "reviews_per_month": 0.92,
+    "number_of_reviews_ltm": 5.0,
+    "reviews_count_from_reviews": 22.0,
+    "days_since_last_review": 267.0,
+    "avg_review_length": 221.62946428571428,
+    "review_sentiment_proxy": 0.6,
+    "review_rating_pct_in_hood": 0.5,
+    "property_size_cluster": 1.0,
+    "amenity_wifi": 1.0,
+    "amenity_kitchen": 1.0,
+    "amenity_washer": 1.0,
+    "amenity_air_conditioning": 0.0,
+    "amenity_heating": 1.0,
+    "amenity_workspace": 1.0,
+    "amenity_balcony_or_patio": 0.0,
+    "amenity_parking": 1.0,
+    "amenity_self_checkin": 1.0,
+    "amenity_long_term_stays": 1.0,
+    "amenity_tv": 1.0,
+    "amenity_coffee": 1.0,
+    "amenity_luggage_dropoff": 0.0,
+    "amenity_pets_allowed": 0.0
+  },
+  "ranges": {
+    "property_type_grouped": {
+      "options": [
+        "entire",
+        "hotel_style",
+        "private_room",
+        "shared_or_other"
+      ]
+    },
+    "accommodates": {
+      "min": 1.0,
+      "max": 16.0,
+      "median": 4.0
+    },
+    "bedrooms": {
+      "min": 0.0,
+      "max": 14.0,
+      "median": 1.0
+    },
+    "beds": {
+      "min": 0.0,
+      "max": 20.0,
+      "median": 2.0
+    },
+    "bathrooms": {
+      "min": 0.0,
+      "max": 12.0,
+      "median": 1.0
+    },
+    "neighbourhood_cleansed": {
+      "options": [
+        "Alsergrund",
+        "Brigittenau",
+        "Donaustadt",
+        "Dbling",
+        "Favoriten",
+        "Floridsdorf",
+        "Hernals",
+        "Hietzing",
+        "Innere Stadt",
+        "Josefstadt",
+        "Landstra§e",
+        "Leopoldstadt",
+        "Liesing",
+        "Margareten",
+        "Mariahilf",
+        "Meidling",
+        "Neubau",
+        "Ottakring",
+        "Penzing",
+        "Rudolfsheim-Fnfhaus",
+        "Simmering",
+        "Wieden",
+        "Whring"
+      ]
+    },
+    "latitude": {
+      "min": 48.12631,
+      "max": 48.29663,
+      "median": 48.202245000000005
+    },
+    "longitude": {
+      "min": 16.198215902562755,
+      "max": 16.54339,
+      "median": 16.361100644523283
+    },
+    "host_is_superhost": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "host_response_time": {
+      "options": [
+        "a few days or more",
+        "unspecified",
+        "within a day",
+        "within a few hours",
+        "within an hour"
+      ]
+    },
+    "host_response_rate": {
+      "min": 0.0,
+      "max": 100.0,
+      "median": 100.0
+    },
+    "host_acceptance_rate": {
+      "min": 0.0,
+      "max": 100.0,
+      "median": 99.0
+    },
+    "host_identity_verified": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "host_listings_count": {
+      "min": 1.0,
+      "max": 1987.0,
+      "median": 8.0
+    },
+    "instant_bookable": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "minimum_nights": {
+      "min": 1.0,
+      "max": 365.0,
+      "median": 2.0
+    },
+    "maximum_nights": {
+      "min": 2.0,
+      "max": 1125.0,
+      "median": 365.0
+    },
+    "review_scores_rating": {
+      "min": 1.0,
+      "max": 5.0,
+      "median": 4.79
+    },
+    "review_scores_cleanliness": {
+      "min": 1.0,
+      "max": 5.0,
+      "median": 4.79
+    },
+    "review_scores_communication": {
+      "min": 1.0,
+      "max": 5.0,
+      "median": 4.89
+    },
+    "review_scores_location": {
+      "min": 1.0,
+      "max": 5.0,
+      "median": 4.75
+    },
+    "number_of_reviews": {
+      "min": 0.0,
+      "max": 1347.0,
+      "median": 15.0
+    },
+    "reviews_per_month": {
+      "min": 0.0,
+      "max": 26.45,
+      "median": 0.92
+    },
+    "number_of_reviews_ltm": {
+      "min": 0.0,
+      "max": 311.0,
+      "median": 5.0
+    },
+    "reviews_count_from_reviews": {
+      "min": 1.0,
+      "max": 1347.0,
+      "median": 22.0
+    },
+    "days_since_last_review": {
+      "min": 237.0,
+      "max": 4507.0,
+      "median": 267.0
+    },
+    "avg_review_length": {
+      "min": 1.0,
+      "max": 1266.0,
+      "median": 221.62946428571428
+    },
+    "review_sentiment_proxy": {
+      "min": -1.0,
+      "max": 1.0,
+      "median": 0.6
+    },
+    "review_rating_pct_in_hood": {
+      "min": 0.0013123359580052,
+      "max": 0.9566326530612244,
+      "median": 0.5
+    },
+    "property_size_cluster": {
+      "min": 0.0,
+      "max": 3.0,
+      "median": 1.0
+    },
+    "amenity_wifi": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "amenity_kitchen": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "amenity_washer": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "amenity_air_conditioning": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "amenity_heating": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "amenity_workspace": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "amenity_balcony_or_patio": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "amenity_parking": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "amenity_self_checkin": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "amenity_long_term_stays": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "amenity_tv": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "amenity_coffee": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "amenity_luggage_dropoff": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "amenity_pets_allowed": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    }
+  }
+}
